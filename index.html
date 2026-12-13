@@ -8,87 +8,84 @@
 <style>
 :root{--bg:#ffffff;--fg:#000000}
 body.dark{--bg:#000000;--fg:#ffffff}
-*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,sans-body{background:var(--bg);color:var(--fg);min-height:100vh;zoom:1.35}
-body,input,select,button,label,span,b,p,h2,h3,div{font-family:-apple-system,BlinkMacSystemFont,sans-serif!important;text-transform:uppercase!important} body{background:var(--bg);color:var(--fg);min-height:100vh;font-size:1.2rem!important}
-
-
-
+*{box-sizing:border-box;margin:0;padding:0;font-family:-apple-system,BlinkMacSystemFont,sans-serif;text-transform:uppercase}
+body{background:var(--bg);color:var(--fg);min-height:100vh;font-size:1.15rem}
 .hidden{display:none!important}
-.logo{font-size:4.5rem;font-weight:900;color:var(--fg);text-align:center;line-height:1;margin:10px 0}
-.logo-sm{font-size:2.2rem;font-weight:900;color:var(--fg)}
-#auth-screen{max-width:440px;margin:0 auto;padding:24px 18px;display:flex;flex-direction:column;gap:12px}
-.fg{display:flex;flex-direction:column;gap:5px}
-.fg label{font-size:.82rem;font-weight:800;text-transform:uppercase}
-input,select{width:100%;padding:13px;border:2px solid var(--fg);border-radius:10px;background:var(--bg);color:var(--fg);font-size:1rem;outline:none}
-.row-btn{display:flex;gap:10px;margin-top:6px}
-.btn{flex:1;padding:14px;border:2px solid var(--fg);border-radius:10px;font-weight:900;font-size:.95rem;cursor:pointer;text-transform:uppercase}
+.logo{font-size:2.4rem;font-weight:900;color:var(--fg);text-align:center;line-height:1;margin:6px 0}
+.logo-sm{font-size:1.5rem;font-weight:900;color:var(--fg)}
+#auth-screen{max-width:420px;margin:0 auto;padding:16px;display:flex;flex-direction:column;gap:8px}
+.fg{display:flex;flex-direction:column;gap:3px}
+.fg label{font-size:.95rem;font-weight:900}
+input,select{width:100%;padding:7px 10px;border:1.5px solid var(--fg);border-radius:7px;background:var(--bg);color:var(--fg);font-size:1.05rem;font-weight:700;outline:none}
+.row-btn{display:flex;gap:8px;margin-top:4px}
+.btn{flex:1;padding:8px 10px;border:1.5px solid var(--fg);border-radius:7px;font-weight:900;font-size:1rem;cursor:pointer}
 .solid{background:var(--fg);color:var(--bg)}
 .outline{background:var(--bg);color:var(--fg)}
-#auth-msg{padding:12px;border:2px solid var(--fg);border-radius:10px;font-weight:900;text-align:center}
-header{display:flex;justify-content:space-between;align-items:center;padding:12px 18px;border-bottom:2px solid var(--fg);position:sticky;top:0;background:var(--bg);z-index:50}
-.badge{border:2px solid var(--fg);padding:4px 10px;border-radius:8px;font-weight:900}
-main{max-width:900px;margin:0 auto;padding:18px;display:flex;flex-direction:column;gap:22px}
-.box{border:2px solid var(--fg);border-radius:14px;padding:16px}
-.title{font-size:1.15rem;font-weight:900;text-transform:uppercase;margin-bottom:12px;border-bottom:2px solid var(--fg);padding-bottom:6px}
-.crow{display:flex;justify-content:space-between;align-items:center;padding:11px;border:2px solid var(--fg);border-radius:10px;margin-bottom:8px;cursor:pointer}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-bottom:12px}
-.card{border:2px solid var(--fg);border-radius:10px;padding:9px;display:flex;flex-direction:column;gap:7px;cursor:pointer}
+#auth-msg{padding:9px;border:1.5px solid var(--fg);border-radius:7px;font-weight:900;font-size:1rem;text-align:center}
+header{display:flex;justify-content:space-between;align-items:center;padding:8px 14px;border-bottom:1.5px solid var(--fg);position:sticky;top:0;background:var(--bg);z-index:50}
+.badge{border:1.5px solid var(--fg);padding:2px 8px;border-radius:6px;font-weight:900;font-size:.95rem}
+main{max-width:850px;margin:0 auto;padding:12px;display:flex;flex-direction:column;gap:14px}
+.box{border:1.5px solid var(--fg);border-radius:10px;padding:12px}
+.title{font-size:1.15rem;font-weight:900;margin-bottom:8px;border-bottom:1.5px solid var(--fg);padding-bottom:4px}
+.crow{display:flex;justify-content:space-between;align-items:center;padding:7px 10px;border:1.5px solid var(--fg);border-radius:7px;margin-bottom:6px;cursor:pointer;font-size:1rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(135px,1fr));gap:8px;margin-bottom:8px}
+.card{border:1.5px solid var(--fg);border-radius:8px;padding:6px;display:flex;flex-direction:column;gap:5px;cursor:pointer}
 .card.sel{background:var(--fg);color:var(--bg)}
-.thumb{width:100%;aspect-ratio:16/9;background:var(--fg);color:var(--bg);display:flex;align-items:center;justify-content:center;border-radius:6px;font-weight:900;font-size:.85rem;text-align:center;padding:5px;border:1px solid var(--bg)}
-.ep{padding:6px;border:1.5px solid var(--fg);border-radius:6px;font-size:.78rem;font-weight:800;background:var(--bg);color:var(--fg);text-align:left;cursor:pointer}
-.sq{display:grid;grid-template-columns:1fr 1fr;gap:8px;border:2px solid var(--fg);padding:10px;border-radius:12px}
-.sq button{padding:10px;border:2px solid var(--fg);border-radius:8px;font-weight:900;background:var(--bg);color:var(--fg);text-transform:uppercase;font-size:.82rem;cursor:pointer}
+.thumb{width:100%;aspect-ratio:16/9;background:var(--fg);color:var(--bg);display:flex;align-items:center;justify-content:center;border-radius:5px;font-weight:900;font-size:.95rem;text-align:center;padding:4px;border:1px solid var(--bg)}
+.ep{padding:5px 7px;border:1px solid var(--fg);border-radius:5px;font-size:.9rem;font-weight:800;background:var(--bg);color:var(--fg);text-align:left;cursor:pointer}
+.sq{display:grid;grid-template-columns:1fr 1fr;gap:6px;border:1.5px solid var(--fg);padding:7px;border-radius:9px}
+.sq button{padding:7px;border:1.5px solid var(--fg);border-radius:6px;font-weight:900;background:var(--bg);color:var(--fg);font-size:.95rem;cursor:pointer}
 .sq button.inv{background:var(--fg);color:var(--bg)}
-.modal{position:fixed;inset:0;background:var(--bg);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px}
-.mcard{width:100%;max-width:440px;border:3px solid var(--fg);border-radius:16px;padding:18px;display:flex;flex-direction:column;gap:10px}
-iframe{width:100%;aspect-ratio:16/9;border:2px solid var(--fg);border-radius:10px}
+.modal{position:fixed;inset:0;background:var(--bg);z-index:999;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:16px}
+.mcard{width:100%;max-width:420px;border:2px solid var(--fg);border-radius:12px;padding:14px;display:flex;flex-direction:column;gap:8px}
+iframe{width:100%;aspect-ratio:16/9;border:1.5px solid var(--fg);border-radius:8px}
 </style>
 </head>
 <body>
-<div id="desk-block" class="hidden" style="padding:50px 20px;text-align:center"><div class="logo">V</div><h2>Solo iPhone e Android</h2></div>
+<div id="desk-block" class="hidden" style="padding:40px 16px;text-align:center"><div class="logo">V</div><h2>SOLO IPHONE E ANDROID</h2></div>
 <div id="auth-screen">
-<div style="display:flex;justify-content:flex-end"><button class="btn outline" style="flex:0 0 auto;padding:6px 12px;font-size:.75rem" onclick="toggleTheme()">BIANCO / NERO</button></div>
+<div style="display:flex;justify-content:flex-end"><button class="btn outline" style="flex:0 0 auto;padding:4px 8px;font-size:.85rem" onclick="toggleTheme()">BIANCO / NERO</button></div>
 <div class="logo">V</div>
-<div class="fg"><label id="l-nome">Categoria 1: Nome</label><input type="text" id="i-nome" placeholder="Nome vero"></div>
-<div class="fg"><label id="l-cogn">Categoria 2: Cognome</label><input type="text" id="i-cogn" placeholder="Cognome vero"></div>
-<div class="fg"><label id="l-mail">Categoria 3: Gmail</label><input type="email" id="i-mail" placeholder="Gmail/Email vera"></div>
-<div class="fg"><label id="l-pass">Categoria 4: Password</label><input type="password" id="i-pass" placeholder="Password vera"></div>
+<div class="fg"><label id="l-nome">CATEGORIA 1: NOME</label><input type="text" id="i-nome" placeholder="NOME"></div>
+<div class="fg"><label id="l-cogn">CATEGORIA 2: COGNOME</label><input type="text" id="i-cogn" placeholder="COGNOME"></div>
+<div class="fg"><label id="l-mail">CATEGORIA 3: GMAIL</label><input type="email" id="i-mail" placeholder="GMAIL"></div>
+<div class="fg"><label id="l-pass">CATEGORIA 4: PASSWORD</label><input type="password" id="i-pass" placeholder="PASSWORD"></div>
 <div class="row-btn">
-<button class="btn solid" id="b-sign" onclick="setMode('signup')">Iscriviti</button>
-<button class="btn outline" id="b-log" onclick="setMode('login')">Accedi</button>
+<button class="btn solid" id="b-sign" onclick="setMode('signup')">ISCRIVITI</button>
+<button class="btn outline" id="b-log" onclick="setMode('login')">ACCEDI</button>
 </div>
-<button class="btn solid" onclick="submitAuth()">Conferma</button>
+<button class="btn solid" onclick="submitAuth()">CONFERMA</button>
 <div id="auth-msg" class="hidden"></div>
 </div>
 <div id="home-screen" class="hidden">
 <header>
 <div class="logo-sm">V</div>
-<div style="display:flex;gap:8px;align-items:center">
-<button class="btn outline" style="padding:6px 10px;font-size:.75rem" onclick="toggleTheme()">TEMA</button>
+<div style="display:flex;gap:6px;align-items:center">
+<button class="btn outline" style="padding:4px 8px;font-size:.85rem" onclick="toggleTheme()">TEMA</button>
 <span class="badge" id="h-res">4</span>
-<button class="btn outline" style="padding:6px 12px;font-size:.8rem" onclick="logout()" id="b-out">Esci</button>
+<button class="btn outline" style="padding:4px 8px;font-size:.85rem" onclick="logout()" id="b-out">ESCI</button>
 </div>
 </header>
 <main>
 <div class="box">
-<div class="title" id="t-c1">Categoria 1: Personaggio delle tue Credenziali</div>
+<div class="title" id="t-c1">CATEGORIA 1: PERSONAGGIO DELLE TUE CREDENZIALI</div>
 <div class="crow" onclick="openEdit('nome')"><b id="lbl-cn">NOME</b><span id="v-nome"></span></div>
 <div class="crow" onclick="openEdit('cognome')"><b id="lbl-cc">COGNOME</b><span id="v-cogn"></span></div>
 <div class="crow" onclick="openEdit('email')"><b>GMAIL</b><span id="v-mail"></span></div>
 <div class="crow" onclick="openEdit('pass')"><b>PASSWORD</b><span>••••••••</span></div>
-<div class="crow" style="cursor:default"><b id="lbl-cl">LINGUA</b><select id="sel-lang" style="width:auto;padding:7px"><option value="it">Italiano</option><option value="en">Inglese</option><option value="fr">Francese</option><option value="es">Spagnolo</option></select></div>
-<button class="btn solid" style="width:100%;margin-bottom:10px" onclick="confirmLang()" id="b-clang">Conferma</button>
-<div class="crow" style="cursor:default"><b id="lbl-cr">RISOLUZIONE</b><select id="sel-res" style="width:auto;padding:7px" onchange="changeRes()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select></div>
+<div class="crow" style="cursor:default"><b id="lbl-cl">LINGUA</b><select id="sel-lang" style="width:auto;padding:5px"><option value="it">ITALIANO</option><option value="en">INGLESE</option><option value="fr">FRANCESE</option><option value="es">SPAGNOLO</option></select></div>
+<button class="btn solid" style="width:100%;margin-bottom:8px" onclick="confirmLang()" id="b-clang">CONFERMA</button>
+<div class="crow" style="cursor:default"><b id="lbl-cr">RISOLUZIONE</b><select id="sel-res" style="width:auto;padding:5px" onchange="changeRes()"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4" selected>4</option><option value="5">5</option><option value="6">6</option><option value="7">7</option><option value="8">8</option></select></div>
 </div>
-<div class="box"><div class="title" id="t-c2">Categoria 2: Cartoni</div><div class="grid" id="g-cartoni"></div><div class="sq"><button onclick="createItem('cartoni')" class="lc">Crea</button><button onclick="addEp('cartoni')" class="la">Aggiungi</button><button class="inv ld" onclick="destroyEp('cartoni')">Distruggi</button><button onclick="saveAll()" class="ls">Salva</button></div></div>
-<div class="box"><div class="title" id="t-c3">Categoria 3: Film</div><div class="grid" id="g-film"></div><div class="sq"><button onclick="createItem('film')" class="lc">Crea</button><button onclick="addEp('film')" class="la">Aggiungi</button><button class="inv ld" onclick="destroyEp('film')">Distruggi</button><button onclick="saveAll()" class="ls">Salva</button></div></div>
-<div class="box"><div class="title" id="t-c4">Categoria 4: Saghe</div><div class="grid" id="g-saghe"></div><div class="sq"><button onclick="createItem('saghe')" class="lc">Crea</button><button onclick="addEp('saghe')" class="la">Aggiungi</button><button class="inv ld" onclick="destroyEp('saghe')">Distruggi</button><button onclick="saveAll()" class="ls">Salva</button></div></div>
-<div class="box"><div class="title" id="t-c5">Categoria 5: Serie TV</div><div class="grid" id="g-serietv"></div><div class="sq"><button onclick="createItem('serietv')" class="lc">Crea</button><button onclick="addEp('serietv')" class="la">Aggiungi</button><button class="inv ld" onclick="destroyEp('serietv')">Distruggi</button><button onclick="saveAll()" class="ls">Salva</button></div></div>
+<div class="box"><div class="title" id="t-c2">CATEGORIA 2: CARTONI</div><div class="grid" id="g-cartoni"></div><div class="sq"><button onclick="createItem('cartoni')" class="lc">CREA</button><button onclick="addEp('cartoni')" class="la">AGGIUNGI</button><button class="inv ld" onclick="destroyEp('cartoni')">DISTRUGGI</button><button onclick="saveAll()" class="ls">SALVA</button></div></div>
+<div class="box"><div class="title" id="t-c3">CATEGORIA 3: FILM</div><div class="grid" id="g-film"></div><div class="sq"><button onclick="createItem('film')" class="lc">CREA</button><button onclick="addEp('film')" class="la">AGGIUNGI</button><button class="inv ld" onclick="destroyEp('film')">DISTRUGGI</button><button onclick="saveAll()" class="ls">SALVA</button></div></div>
+<div class="box"><div class="title" id="t-c4">CATEGORIA 4: SAGHE</div><div class="grid" id="g-saghe"></div><div class="sq"><button onclick="createItem('saghe')" class="lc">CREA</button><button onclick="addEp('saghe')" class="la">AGGIUNGI</button><button class="inv ld" onclick="destroyEp('saghe')">DISTRUGGI</button><button onclick="saveAll()" class="ls">SALVA</button></div></div>
+<div class="box"><div class="title" id="t-c5">CATEGORIA 5: SERIE TV</div><div class="grid" id="g-serietv"></div><div class="sq"><button onclick="createItem('serietv')" class="lc">CREA</button><button onclick="addEp('serietv')" class="la">AGGIUNGI</button><button class="inv ld" onclick="destroyEp('serietv')">DISTRUGGI</button><button onclick="saveAll()" class="ls">SALVA</button></div></div>
 </main>
 </div>
-<div id="edit-modal" class="modal hidden"><div class="mcard"><h3>Modifica</h3><p id="ed-info" style="font-weight:700"></p><input type="text" id="ed-val" placeholder="Nuovo valore"><input type="text" id="ed-code" placeholder="Codice di verifica" class="hidden"><button class="btn solid" onclick="confirmEdit()">Conferma</button><button class="btn outline" onclick="closeEdit()">Annulla</button></div></div>
-<div id="play-modal" class="modal hidden"><div class="mcard" style="max-width:650px"><h3 id="pl-title">Video</h3><iframe id="yt-fr" src="" allowfullscreen></iframe><button class="btn solid" onclick="closePlay()" id="b-close">Chiudi</button></div></div>
-<div id="load-modal" class="modal hidden"><div class="logo">V</div><b style="margin-top:10px">Caricamento...</b></div>
+<div id="edit-modal" class="modal hidden"><div class="mcard"><h3>MODIFICA</h3><p id="ed-info" style="font-weight:800"></p><input type="text" id="ed-val" placeholder="NUOVO VALORE"><input type="text" id="ed-code" placeholder="CODICE DI VERIFICA" class="hidden"><button class="btn solid" onclick="confirmEdit()">CONFERMA</button><button class="btn outline" onclick="closeEdit()">ANNULLA</button></div></div>
+<div id="play-modal" class="modal hidden"><div class="mcard" style="max-width:650px"><h3 id="pl-title">VIDEO</h3><iframe id="yt-fr" src="" allowfullscreen></iframe><button class="btn solid" onclick="closePlay()" id="b-close">CHIUDI</button></div></div>
+<div id="load-modal" class="modal hidden"><div class="logo">V</div><b style="margin-top:8px">CARICAMENTO...</b></div>
 <script>
 let mode='signup',user=null,edField='',edCode='',sel={cartoni:null,film:null,saghe:null,serietv:null};
 let cat=JSON.parse(localStorage.getItem('v_cat'))||{cartoni:[],film:[],saghe:[],serietv:[]};
@@ -97,10 +94,10 @@ function toggleTheme(){document.body.classList.toggle('dark');localStorage.setIt
 if(!/iPhone|iPad|iPod|Android/i.test(navigator.userAgent)&&window.innerWidth>950){document.getElementById('auth-screen').classList.add('hidden');document.getElementById('desk-block').classList.remove('hidden')}
 function setMode(m){
   mode=m;
-  document.getElementById('l-nome').innerText=m==='signup'?'Categoria 1: Crea il tuo Nome':'Categoria 1: Nome';
-  document.getElementById('l-cogn').innerText=m==='signup'?'Categoria 2: Crea il tuo Cognome':'Categoria 2: Cognome';
-  document.getElementById('l-mail').innerText=m==='signup'?'Categoria 3: Crea la tua Email':'Categoria 3: Gmail';
-  document.getElementById('l-pass').innerText=m==='signup'?'Categoria 4: Crea la tua Password':'Categoria 4: Password';
+  document.getElementById('l-nome').innerText=m==='signup'?'CATEGORIA 1: CREA IL TUO NOME':'CATEGORIA 1: NOME';
+  document.getElementById('l-cogn').innerText=m==='signup'?'CATEGORIA 2: CREA IL TUO COGNOME':'CATEGORIA 2: COGNOME';
+  document.getElementById('l-mail').innerText=m==='signup'?'CATEGORIA 3: CREA LA TUA EMAIL':'CATEGORIA 3: GMAIL';
+  document.getElementById('l-pass').innerText=m==='signup'?'CATEGORIA 4: CREA LA TUA PASSWORD':'CATEGORIA 4: PASSWORD';
   document.getElementById('b-sign').className=m==='signup'?'btn solid':'btn outline';
   document.getElementById('b-log').className=m==='login'?'btn solid':'btn outline';
 }
@@ -136,16 +133,16 @@ function updUI(){
 }
 function openEdit(f){
   edField=f;document.getElementById('edit-modal').classList.remove('hidden');document.getElementById('ed-val').value='';document.getElementById('ed-code').value='';
-  if(f==='email'){document.getElementById('ed-code').classList.add('hidden');document.getElementById('ed-info').innerText='Nuova Gmail reale:'}
-  else{edCode=Math.floor(100000+Math.random()*900000).toString();document.getElementById('ed-code').classList.remove('hidden');document.getElementById('ed-info').innerText='SMS telefono - Codice verifica: '+edCode}
+  if(f==='email'){document.getElementById('ed-code').classList.add('hidden');document.getElementById('ed-info').innerText='NUOVA GMAIL:'}
+  else{edCode=Math.floor(100000+Math.random()*900000).toString();document.getElementById('ed-code').classList.remove('hidden');document.getElementById('ed-info').innerText='SMS TELEFONO - CODICE VERIFICA: '+edCode}
 }
 function closeEdit(){document.getElementById('edit-modal').classList.add('hidden')}
 function confirmEdit(){
   const v=document.getElementById('ed-val').value.trim(),cv=document.getElementById('ed-code').value.trim();if(!v)return;
-  if(edField!=='email'&&cv!==edCode){alert('Codice errato');return}
+  if(edField!=='email'&&cv!==edCode){alert('CODICE ERRATO');return}
   const oldE=user.e;closeEdit();
   loadAnim(()=>{
-    if(edField==='email'){user.e=v;alert('SMS telefono: Ti sei appena iscritto con la tua nuova email ('+v+')')}
+    if(edField==='email'){user.e=v;alert('SMS TELEFONO: TI SEI APPENA ISCRITTO CON LA TUA NUOVA EMAIL ('+v+')')}
     else if(edField==='pass')user.p=v;
     else if(edField==='nome')user.n=v;
     else if(edField==='cognome')user.c=v;
@@ -157,10 +154,10 @@ function changeRes(){user.res=document.getElementById('sel-res').value;document.
 function saveUser(oe){let u=JSON.parse(localStorage.getItem('v_users'))||[];const i=u.findIndex(x=>x.e===oe);if(i!==-1)u[i]=user;localStorage.setItem('v_users',JSON.stringify(u))}
 function loadAnim(cb){const o=document.getElementById('load-modal');o.classList.remove('hidden');setTimeout(()=>{o.classList.add('hidden');cb()},850)}
 const tr={
-  it:{c1:'Categoria 1: Personaggio delle tue Credenziali',c2:'Categoria 2: Cartoni',c3:'Categoria 3: Film',c4:'Categoria 4: Saghe',c5:'Categoria 5: Serie TV',cr:'Crea',ad:'Aggiungi',ds:'Distruggi',sv:'Salva',ln:'LINGUA',rs:'RISOLUZIONE',cf:'Conferma',ex:'Esci',nm:'NOME',cg:'COGNOME',cl:'Chiudi'},
-  en:{c1:'Category 1: Your Credentials Character',c2:'Category 2: Cartoons',c3:'Category 3: Movies',c4:'Category 4: Sagas',c5:'Category 5: TV Series',cr:'Create',ad:'Add',ds:'Destroy',sv:'Save',ln:'LANGUAGE',rs:'RESOLUTION',cf:'Confirm',ex:'Logout',nm:'FIRST NAME',cg:'LAST NAME',cl:'Close'},
-  fr:{c1:'Catégorie 1: Personnage de vos Identifiants',c2:'Catégorie 2: Dessins Animés',c3:'Catégorie 3: Films',c4:'Catégorie 4: Sagas',c5:'Catégorie 5: Séries TV',cr:'Créer',ad:'Ajouter',ds:'Détruire',sv:'Enregistrer',ln:'LANGUE',rs:'RÉSOLUTION',cf:'Confirmer',ex:'Quitter',nm:'PRÉNOM',cg:'NOM',cl:'Fermer'},
-  es:{c1:'Categoría 1: Personaje de tus Credenciales',c2:'Categoría 2: Dibujos Animados',c3:'Categoría 3: Películas',c4:'Categoría 4: Sagas',c5:'Categoría 5: Series de TV',cr:'Crear',ad:'Añadir',ds:'Destruir',sv:'Guardar',ln:'IDIOMA',rs:'RESOLUCIÓN',cf:'Confirmar',ex:'Salir',nm:'NOMBRE',cg:'APELLIDO',cl:'Cerrar'}
+  it:{c1:'CATEGORIA 1: PERSONAGGIO DELLE TUE CREDENZIALI',c2:'CATEGORIA 2: CARTONI',c3:'CATEGORIA 3: FILM',c4:'CATEGORIA 4: SAGHE',c5:'CATEGORIA 5: SERIE TV',cr:'CREA',ad:'AGGIUNGI',ds:'DISTRUGGI',sv:'SALVA',ln:'LINGUA',rs:'RISOLUZIONE',cf:'CONFERMA',ex:'ESCI',nm:'NOME',cg:'COGNOME',cl:'CHIUDI'},
+  en:{c1:'CATEGORY 1: YOUR CREDENTIALS CHARACTER',c2:'CATEGORY 2: CARTOONS',c3:'CATEGORY 3: MOVIES',c4:'CATEGORY 4: SAGAS',c5:'CATEGORY 5: TV SERIES',cr:'CREATE',ad:'ADD',ds:'DESTROY',sv:'SAVE',ln:'LANGUAGE',rs:'RESOLUTION',cf:'CONFIRM',ex:'LOGOUT',nm:'FIRST NAME',cg:'LAST NAME',cl:'CLOSE'},
+  fr:{c1:'CATÉGORIE 1: PERSONNAGE DE VOS IDENTIFIANTS',c2:'CATÉGORIE 2: DESSINS ANIMÉS',c3:'CATÉGORIE 3: FILMS',c4:'CATÉGORIE 4: SAGAS',c5:'CATÉGORIE 5: SÉRIES TV',cr:'CRÉER',ad:'AJOUTER',ds:'DÉTRUIRE',sv:'ENREGISTRER',ln:'LANGUE',rs:'RÉSOLUTION',cf:'CONFIRMER',ex:'QUITTER',nm:'PRÉNOM',cg:'NOM',cl:'FERMER'},
+  es:{c1:'CATEGORÍA 1: PERSONAJE DE TUS CREDENCIALES',c2:'CATEGORÍA 2: DIBUJOS ANIMADOS',c3:'CATEGORÍA 3: PELÍCULAS',c4:'CATEGORÍA 4: SAGAS',c5:'CATEGORÍA 5: SERIES DE TV',cr:'CREAR',ad:'AÑADIR',ds:'DESTRUIR',sv:'GUARDAR',ln:'IDIOMA',rs:'RESOLUCIÓN',cf:'CONFIRMAR',ex:'SALIR',nm:'NOMBRE',cg:'APELLIDO',cl:'CERRAR'}
 };
 function applyLang(l){
   const t=tr[l]||tr.it;
@@ -169,25 +166,25 @@ function applyLang(l){
   document.getElementById('b-clang').innerText=t.cf;document.getElementById('b-out').innerText=t.ex;document.getElementById('b-close').innerText=t.cl;
   document.querySelectorAll('.lc').forEach(x=>x.innerText=t.cr);document.querySelectorAll('.la').forEach(x=>x.innerText=t.ad);document.querySelectorAll('.ld').forEach(x=>x.innerText=t.ds);document.querySelectorAll('.ls').forEach(x=>x.innerText=t.sv);
 }
-function createItem(k){const t=prompt('Nome da creare:');if(!t)return;cat[k].push({t,eps:[]});sel[k]=cat[k].length-1;renderCat(k)}
+function createItem(k){const t=prompt('NOME DA CREARE:');if(!t)return;cat[k].push({t,eps:[]});sel[k]=cat[k].length-1;renderCat(k)}
 function ytId(u){const m=u.match(/(?:youtube\.com\/(?:[^\/]+\/.+\/|(?:v|e(?:mbed)?)\/|.*[?&]v=)|youtu\.be\/|youtubekids\.com\/watch\?v=)([^"&?\/\s]{11})/);return m?m[1]:null}
 function addEp(k){
-  if(!cat[k].length){alert('Prima tocca CREA');return}
+  if(!cat[k].length){alert('PRIMA TOCCA CREA');return}
   const i=sel[k]!==null?sel[k]:cat[k].length-1;
-  const n=prompt('Nome episodio:');if(!n)return;
-  const u=prompt('Link YouTube o YouTube Kids:');const id=ytId(u||'');
-  if(!id){alert('Link non valido');return}
+  const n=prompt('NOME EPISODIO:');if(!n)return;
+  const u=prompt('LINK YOUTUBE O YOUTUBE KIDS:');const id=ytId(u||'');
+  if(!id){alert('LINK NON VALIDO');return}
   cat[k][i].eps.push({n,id});renderCat(k);
 }
 function destroyEp(k){
   if(!cat[k].length)return;
   const i=sel[k]!==null?sel[k]:cat[k].length-1,it=cat[k][i];
   if(!it.eps.length){cat[k].splice(i,1);sel[k]=null;renderCat(k);return}
-  let txt='Numero episodio da distruggere:\n';it.eps.forEach((e,x)=>txt+=(x+1)+' - '+e.n+'\n');
+  let txt='NUMERO EPISODIO DA DISTRUGGERE:\n';it.eps.forEach((e,x)=>txt+=(x+1)+' - '+e.n+'\n');
   const ch=parseInt(prompt(txt),10);
   if(!isNaN(ch)&&ch>=1&&ch<=it.eps.length){it.eps.splice(ch-1,1);renderCat(k)}
 }
-function saveAll(){localStorage.setItem('v_cat',JSON.stringify(cat));alert('Salvato!')}
+function saveAll(){localStorage.setItem('v_cat',JSON.stringify(cat));alert('SALVATO!')}
 function renderCat(k){
   const g=document.getElementById('g-'+k);g.innerHTML='';
   cat[k].forEach((it,i)=>{
@@ -197,6 +194,7 @@ function renderCat(k){
   });
 }
 function play(t,id){document.getElementById('pl-title').innerText=t+' ['+(user.res||'4')+']';document.getElementById('yt-fr').src='https://youtube.com}
+
 function closePlay(){document.getElementById('yt-fr').src='';document.getElementById('play-modal').classList.add('hidden')}
 </script>
 </body>
