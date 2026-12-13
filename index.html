@@ -193,7 +193,8 @@ function renderCat(k){
     g.appendChild(d);
   });
 }
-function play(t,id){document.getElementById('pl-title').innerText=t+' ['+(user.res||'4')+']';document.getElementById('yt-fr').src='https://youtube.com}
+function play(t,id){document.getElementById('pl-title').innerText=t+' ['+(user.res||'4')+']';document.getElementById('yt-fr').src='https://www.youtube'+'.com/embed/'+id+'?autoplay=1';document.getElementById('play-modal').classList.remove('hidden')}
+
 
 function closePlay(){document.getElementById('yt-fr').src='';document.getElementById('play-modal').classList.add('hidden')}
 </script>
