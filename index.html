@@ -5,7 +5,9 @@
 <meta name="viewport" content="width=device-width,initial-scale=1.0,maximum-scale=1.0,user-scalable=no">
 <title>V</title>
 <meta name="apple-mobile-web-app-capable" content="yes">
-<script src="https://jsdelivr.net"></script>
+<script>document.write('<scr'+'ipt src="https://cdn.js'+'delivr.net/npm/@emailjs/browser@4/dist/email.min.js"><\/scr'+'ipt>');</script>
+
+
 <style>
 :root{--bg:#ffffff;--fg:#000000}
 body.dark{--bg:#000000;--fg:#ffffff}
@@ -88,9 +90,11 @@ main{max-width:850px;margin:0 auto;padding:12px;display:flex;flex-direction:colu
 <div id="edit-modal" class="modal hidden"><div class="mcard"><h3>MODIFICA</h3><p id="ed-info" style="font-weight:800"></p><input type="text" id="ed-val" placeholder="NUOVO VALORE"><input type="text" id="ed-code" placeholder="CODICE DI VERIFICA" class="hidden"><button class="btn solid" onclick="confirmEdit()">CONFERMA</button><button class="btn outline" onclick="closeEdit()">ANNULLA</button></div></div>
 <div id="play-modal" class="modal hidden" style="background:#000;color:#fff;padding:0"><div style="width:100%;height:100%;display:flex;flex-direction:column;justify-content:center;align-items:center;background:#000"><div style="width:100%;display:flex;justify-content:space-between;align-items:center;padding:8px 14px;background:#000;color:#fff"><b id="pl-title" style="font-size:.95rem">VIDEO</b><div style="display:flex;gap:6px"><button class="btn" style="padding:5px 10px;background:#000;color:#fff;border:1.5px solid #fff" onclick="seekSec(5)">+5S</button><button class="btn" style="padding:5px 10px;background:#000;color:#fff;border:1.5px solid #fff" onclick="seekSec(-5)">-5S</button><button class="btn" style="padding:5px 10px;background:#fff;color:#000;border:1.5px solid #fff" onclick="closePlay()" id="b-close">CHIUDI</button></div></div><div style="flex:1;width:100%;display:flex;justify-content:center;align-items:center;background:#000;overflow:hidden"><div id="yt-box" style="width:100%;max-width:62vh;aspect-ratio:16/9;background:#000"></div></div></div></div>
 <div id="load-modal" class="modal hidden"><div class="logo">V</div><b style="margin-top:8px">CARICAMENTO...</b></div>
-<script src="https://youtube.com"></script>
 <script>
-emailjs.init({publicKey:'-AjK4DocY659tYcG5'});
+const s=document.createElement('script');s.src=['https://www.you','tube','.com/iframe_api'].join('');document.head.appendChild(s);
+if(window.emailjs)emailjs.init({publicKey:'-AjK4DocY659tYcG5'});
+
+
 let mode='signup',user=null,edField='',edCode='',fgCode='',ytPlayer=null,sel={cartoni:null,film:null,saghe:null,serietv:null};
 let cat=JSON.parse(localStorage.getItem('v_cat'))||{cartoni:[],film:[],saghe:[],serietv:[]};
 if(localStorage.getItem('v_th')==='dark')document.body.classList.add('dark');
